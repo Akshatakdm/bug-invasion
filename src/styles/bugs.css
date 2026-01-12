@@ -1,0 +1,39 @@
+.bug-area {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    z-index: 1;
+    cursor: default;
+}
+
+.bug {
+    position: absolute;
+    cursor: crosshair;
+    pointer-events: auto;
+    z-index: 2;
+    user-select: none;
+    animation-name: moveBug;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+.erase-mode {
+    cursor: grab;
+}
+
+.erase-mode .bug {
+    cursor: grabbing;
+}
+
+
+
+
+@keyframes moveBug {
+    from {
+        transform: translate(0, 0);
+    }
+
+    to {
+        transform: translate(var(--move-x), var(--move-y));
+    }
+}

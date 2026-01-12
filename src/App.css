@@ -1,0 +1,57 @@
+.app {
+  height: 100vh;
+  background: #0f172a;
+}
+
+.erase-btn,
+.bottom-btn,
+.start-btn {
+  z-index: 10;
+  pointer-events: auto;
+}
+
+/* Initial CTA */
+.start-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 24px;
+  padding: 20px 40px;
+  cursor: pointer;
+  border-radius: 8px;
+  border: none;
+}
+
+/* Erase CTA */
+.erase-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background: #22c55e;
+  color: black;
+  padding: 12px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+}
+
+.erase-btn.active {
+  background: #16a34a;
+  color: white;
+}
+
+/* Bottom Start / Stop */
+.bottom-btn {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: crimson;
+  color: white;
+  padding: 14px 30px;
+  font-size: 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
